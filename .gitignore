@@ -1,0 +1,14 @@
+# Ignore environment files
+.env
+
+# Ignore database config
+config.php
+
+# Ignore XAMPP / system files
+.htaccess
+.idea/
+.vscode/
+
+# Ignore OS files
+Thumbs.db
+.DS_Store
